@@ -4,7 +4,7 @@ const $ = s => document.querySelector(s), ruhig = matchMedia('(prefers-reduced-m
 const MO = {
   regenstadt: ['Stadt', '„Mach mir eine Stadt.“', '„Nachts im Regen. In manchen Fenstern brennt Licht, in anderen nicht. Unten fahren Autos, und die nasse Straße spiegelt alles.“'],
   wanderer: ['Mensch', '„Mach mir eine Figur, die läuft.“', '„Klein vor einer großen Landschaft. Die Sonne steht tief dahinter und zeichnet einen hellen Rand. Die Kamera fährt langsam zurück.“'],
-  wal: ['Tier', '„Mach mir einen Wal.“', '„Er ist schwer und lässt sich Zeit. Das Licht fällt von oben durchs Wasser. Ein Fischschwarm zieht unter ihm vorbei.“'],
+  wal: ['Tier', '„Mach mir ein Tier.“', '„Einen Wal. Er ist schwer und lässt sich Zeit. Das Licht fällt von oben durchs Wasser. Ein Fischschwarm zieht unter ihm vorbei.“'],
   planet: ['Planet', '„Mach mir einen Planeten.“', '„Das Licht kommt nur von einer Seite. Am Rand liegt eine dünne Schicht aus Luft. Die Ringe werfen einen Schatten.“'],
   bergwald: ['Wald', '„Mach mir einen Wald.“', '„Vorne dunkel und scharf, hinten hell und im Dunst. Ganz hinten steht die Sonne. Kein Baum gleicht dem anderen.“'],
 };
